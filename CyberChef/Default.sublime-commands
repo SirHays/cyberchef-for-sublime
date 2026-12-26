@@ -1,0 +1,3572 @@
+[
+  {
+    "caption": "CyberChef: Configure & Run Operation (Custom Arguments)...",
+    "command": "cyber_chef_configure_op",
+    "args": {
+      "to_new_tab": false
+    }
+  },
+  {
+    "caption": "CyberChef: Configure & Run Operation to New Tab...",
+    "command": "cyber_chef_configure_op",
+    "args": {
+      "to_new_tab": true
+    }
+  },
+  {
+    "caption": "CyberChef: Bake Recipe (Chain Multiple Operations)...",
+    "command": "cyber_chef_bake_recipe",
+    "args": {
+      "to_new_tab": false
+    }
+  },
+  {
+    "caption": "CyberChef: Bake Recipe to New Tab...",
+    "command": "cyber_chef_bake_recipe",
+    "args": {
+      "to_new_tab": true
+    }
+  },
+  {
+    "caption": "CyberChef: A1Z26 Cipher Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "A1Z26 Cipher Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: A1Z26 Cipher Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "A1Z26 Cipher Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: ADD",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "ADD"
+    }
+  },
+  {
+    "caption": "CyberChef: AES Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "AES Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: AES Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "AES Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: AES Key Unwrap",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "AES Key Unwrap"
+    }
+  },
+  {
+    "caption": "CyberChef: AES Key Wrap",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "AES Key Wrap"
+    }
+  },
+  {
+    "caption": "CyberChef: AMF Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "AMF Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: AMF Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "AMF Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: AND",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "AND"
+    }
+  },
+  {
+    "caption": "CyberChef: Add Text To Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Add Text To Image"
+    }
+  },
+  {
+    "caption": "CyberChef: Add line numbers",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Add line numbers"
+    }
+  },
+  {
+    "caption": "CyberChef: Adler-32 Checksum",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Adler-32 Checksum"
+    }
+  },
+  {
+    "caption": "CyberChef: Affine Cipher Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Affine Cipher Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: Affine Cipher Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Affine Cipher Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: Alternating Caps",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Alternating Caps"
+    }
+  },
+  {
+    "caption": "CyberChef: Analyse UUID",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Analyse UUID"
+    }
+  },
+  {
+    "caption": "CyberChef: Analyse hash",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Analyse hash"
+    }
+  },
+  {
+    "caption": "CyberChef: Argon2",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Argon2"
+    }
+  },
+  {
+    "caption": "CyberChef: Argon2 compare",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Argon2 compare"
+    }
+  },
+  {
+    "caption": "CyberChef: Ascon Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Ascon Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Ascon Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Ascon Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Ascon Hash",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Ascon Hash"
+    }
+  },
+  {
+    "caption": "CyberChef: Ascon MAC",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Ascon MAC"
+    }
+  },
+  {
+    "caption": "CyberChef: Atbash Cipher",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Atbash Cipher"
+    }
+  },
+  {
+    "caption": "CyberChef: Automated Validation Test Op",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Automated Validation Test Op"
+    }
+  },
+  {
+    "caption": "CyberChef: Avro to JSON",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Avro to JSON"
+    }
+  },
+  {
+    "caption": "CyberChef: BLAKE2b",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "BLAKE2b"
+    }
+  },
+  {
+    "caption": "CyberChef: BLAKE2s",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "BLAKE2s"
+    }
+  },
+  {
+    "caption": "CyberChef: BLAKE3",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "BLAKE3"
+    }
+  },
+  {
+    "caption": "CyberChef: BSON deserialise",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "BSON deserialise"
+    }
+  },
+  {
+    "caption": "CyberChef: BSON serialise",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "BSON serialise"
+    }
+  },
+  {
+    "caption": "CyberChef: Bacon Cipher Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Bacon Cipher Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: Bacon Cipher Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Bacon Cipher Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: Bcrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Bcrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Bcrypt compare",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Bcrypt compare"
+    }
+  },
+  {
+    "caption": "CyberChef: Bcrypt parse",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Bcrypt parse"
+    }
+  },
+  {
+    "caption": "CyberChef: Bifid Cipher Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Bifid Cipher Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: Bifid Cipher Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Bifid Cipher Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: Bit shift left",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Bit shift left"
+    }
+  },
+  {
+    "caption": "CyberChef: Bit shift right",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Bit shift right"
+    }
+  },
+  {
+    "caption": "CyberChef: Blowfish Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Blowfish Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Blowfish Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Blowfish Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Blur Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Blur Image"
+    }
+  },
+  {
+    "caption": "CyberChef: Bombe",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Bombe"
+    }
+  },
+  {
+    "caption": "CyberChef: Bzip2 Compress",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Bzip2 Compress"
+    }
+  },
+  {
+    "caption": "CyberChef: Bzip2 Decompress",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Bzip2 Decompress"
+    }
+  },
+  {
+    "caption": "CyberChef: CBOR Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "CBOR Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: CBOR Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "CBOR Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: CMAC",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "CMAC"
+    }
+  },
+  {
+    "caption": "CyberChef: CRC Checksum",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "CRC Checksum"
+    }
+  },
+  {
+    "caption": "CyberChef: CSS Beautify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "CSS Beautify"
+    }
+  },
+  {
+    "caption": "CyberChef: CSS Minify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "CSS Minify"
+    }
+  },
+  {
+    "caption": "CyberChef: CSS selector",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "CSS selector"
+    }
+  },
+  {
+    "caption": "CyberChef: CSV to JSON",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "CSV to JSON"
+    }
+  },
+  {
+    "caption": "CyberChef: CTPH",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "CTPH"
+    }
+  },
+  {
+    "caption": "CyberChef: Caesar Box Cipher",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Caesar Box Cipher"
+    }
+  },
+  {
+    "caption": "CyberChef: Caret/M-decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Caret/M-decode"
+    }
+  },
+  {
+    "caption": "CyberChef: Cartesian Product",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Cartesian Product"
+    }
+  },
+  {
+    "caption": "CyberChef: Cetacean Cipher Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Cetacean Cipher Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: Cetacean Cipher Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Cetacean Cipher Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: ChaCha",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "ChaCha"
+    }
+  },
+  {
+    "caption": "CyberChef: Change IP format",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Change IP format"
+    }
+  },
+  {
+    "caption": "CyberChef: Chi Square",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Chi Square"
+    }
+  },
+  {
+    "caption": "CyberChef: CipherSaber2 Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "CipherSaber2 Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: CipherSaber2 Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "CipherSaber2 Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Citrix CTX1 Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Citrix CTX1 Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: Citrix CTX1 Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Citrix CTX1 Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: Colossus",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Colossus"
+    }
+  },
+  {
+    "caption": "CyberChef: Comment",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Comment"
+    }
+  },
+  {
+    "caption": "CyberChef: Compare CTPH hashes",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Compare CTPH hashes"
+    }
+  },
+  {
+    "caption": "CyberChef: Compare SSDEEP hashes",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Compare SSDEEP hashes"
+    }
+  },
+  {
+    "caption": "CyberChef: Conditional Jump",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Conditional Jump"
+    }
+  },
+  {
+    "caption": "CyberChef: Contain Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Contain Image"
+    }
+  },
+  {
+    "caption": "CyberChef: Convert Image Format",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Convert Image Format"
+    }
+  },
+  {
+    "caption": "CyberChef: Convert Leet Speak",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Convert Leet Speak"
+    }
+  },
+  {
+    "caption": "CyberChef: Convert area",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Convert area"
+    }
+  },
+  {
+    "caption": "CyberChef: Convert co-ordinate format",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Convert co-ordinate format"
+    }
+  },
+  {
+    "caption": "CyberChef: Convert data units",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Convert data units"
+    }
+  },
+  {
+    "caption": "CyberChef: Convert distance",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Convert distance"
+    }
+  },
+  {
+    "caption": "CyberChef: Convert mass",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Convert mass"
+    }
+  },
+  {
+    "caption": "CyberChef: Convert speed",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Convert speed"
+    }
+  },
+  {
+    "caption": "CyberChef: Convert to NATO alphabet",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Convert to NATO alphabet"
+    }
+  },
+  {
+    "caption": "CyberChef: Count occurrences",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Count occurrences"
+    }
+  },
+  {
+    "caption": "CyberChef: Cover Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Cover Image"
+    }
+  },
+  {
+    "caption": "CyberChef: Crop Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Crop Image"
+    }
+  },
+  {
+    "caption": "CyberChef: DES Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "DES Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: DES Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "DES Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: DNS over HTTPS",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "DNS over HTTPS"
+    }
+  },
+  {
+    "caption": "CyberChef: DateTime Delta",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "DateTime Delta"
+    }
+  },
+  {
+    "caption": "CyberChef: Dechunk HTTP response",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Dechunk HTTP response"
+    }
+  },
+  {
+    "caption": "CyberChef: Decode NetBIOS Name",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Decode NetBIOS Name"
+    }
+  },
+  {
+    "caption": "CyberChef: Decode text",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Decode text"
+    }
+  },
+  {
+    "caption": "CyberChef: Defang IP Addresses",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Defang IP Addresses"
+    }
+  },
+  {
+    "caption": "CyberChef: Defang URL",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Defang URL"
+    }
+  },
+  {
+    "caption": "CyberChef: Derive EVP key",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Derive EVP key"
+    }
+  },
+  {
+    "caption": "CyberChef: Derive HKDF key",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Derive HKDF key"
+    }
+  },
+  {
+    "caption": "CyberChef: Derive PBKDF2 key",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Derive PBKDF2 key"
+    }
+  },
+  {
+    "caption": "CyberChef: Detect File Type",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Detect File Type"
+    }
+  },
+  {
+    "caption": "CyberChef: Diff",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Diff"
+    }
+  },
+  {
+    "caption": "CyberChef: Disassemble ARM",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Disassemble ARM"
+    }
+  },
+  {
+    "caption": "CyberChef: Disassemble x86",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Disassemble x86"
+    }
+  },
+  {
+    "caption": "CyberChef: Dither Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Dither Image"
+    }
+  },
+  {
+    "caption": "CyberChef: Divide",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Divide"
+    }
+  },
+  {
+    "caption": "CyberChef: Drop bytes",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Drop bytes"
+    }
+  },
+  {
+    "caption": "CyberChef: Drop nth bytes",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Drop nth bytes"
+    }
+  },
+  {
+    "caption": "CyberChef: ECDSA Sign",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "ECDSA Sign"
+    }
+  },
+  {
+    "caption": "CyberChef: ECDSA Signature Conversion",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "ECDSA Signature Conversion"
+    }
+  },
+  {
+    "caption": "CyberChef: ECDSA Verify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "ECDSA Verify"
+    }
+  },
+  {
+    "caption": "CyberChef: ELF Info",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "ELF Info"
+    }
+  },
+  {
+    "caption": "CyberChef: Encode NetBIOS Name",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Encode NetBIOS Name"
+    }
+  },
+  {
+    "caption": "CyberChef: Encode text",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Encode text"
+    }
+  },
+  {
+    "caption": "CyberChef: Enigma",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Enigma"
+    }
+  },
+  {
+    "caption": "CyberChef: Entropy",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Entropy"
+    }
+  },
+  {
+    "caption": "CyberChef: Escape Smart Characters",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Escape Smart Characters"
+    }
+  },
+  {
+    "caption": "CyberChef: Escape Unicode Characters",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Escape Unicode Characters"
+    }
+  },
+  {
+    "caption": "CyberChef: Escape string",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Escape string"
+    }
+  },
+  {
+    "caption": "CyberChef: Expand alphabet range",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Expand alphabet range"
+    }
+  },
+  {
+    "caption": "CyberChef: Extended GCD",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extended GCD"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract Audio Metadata",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract Audio Metadata"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract EXIF",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract EXIF"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract Files",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract Files"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract ID3",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract ID3"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract IP addresses",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract IP addresses"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract LSB",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract LSB"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract MAC addresses",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract MAC addresses"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract RGBA",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract RGBA"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract URLs",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract URLs"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract dates",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract dates"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract domains",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract domains"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract email addresses",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract email addresses"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract file paths",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract file paths"
+    }
+  },
+  {
+    "caption": "CyberChef: Extract hashes",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Extract hashes"
+    }
+  },
+  {
+    "caption": "CyberChef: Fang URL",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Fang URL"
+    }
+  },
+  {
+    "caption": "CyberChef: Fernet Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Fernet Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Fernet Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Fernet Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: File Tree",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "File Tree"
+    }
+  },
+  {
+    "caption": "CyberChef: Filter",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Filter"
+    }
+  },
+  {
+    "caption": "CyberChef: Find / Replace",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Find / Replace"
+    }
+  },
+  {
+    "caption": "CyberChef: Flask Session Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Flask Session Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: Flask Session Sign",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Flask Session Sign"
+    }
+  },
+  {
+    "caption": "CyberChef: Flask Session Verify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Flask Session Verify"
+    }
+  },
+  {
+    "caption": "CyberChef: Fletcher-16 Checksum",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Fletcher-16 Checksum"
+    }
+  },
+  {
+    "caption": "CyberChef: Fletcher-32 Checksum",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Fletcher-32 Checksum"
+    }
+  },
+  {
+    "caption": "CyberChef: Fletcher-64 Checksum",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Fletcher-64 Checksum"
+    }
+  },
+  {
+    "caption": "CyberChef: Fletcher-8 Checksum",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Fletcher-8 Checksum"
+    }
+  },
+  {
+    "caption": "CyberChef: Flip Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Flip Image"
+    }
+  },
+  {
+    "caption": "CyberChef: Fork",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Fork"
+    }
+  },
+  {
+    "caption": "CyberChef: Format MAC addresses",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Format MAC addresses"
+    }
+  },
+  {
+    "caption": "CyberChef: Frequency distribution",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Frequency distribution"
+    }
+  },
+  {
+    "caption": "CyberChef: From BCD",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From BCD"
+    }
+  },
+  {
+    "caption": "CyberChef: From Base",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Base"
+    }
+  },
+  {
+    "caption": "CyberChef: From Base32",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Base32"
+    }
+  },
+  {
+    "caption": "CyberChef: From Base45",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Base45"
+    }
+  },
+  {
+    "caption": "CyberChef: From Base58",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Base58"
+    }
+  },
+  {
+    "caption": "CyberChef: From Base62",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Base62"
+    }
+  },
+  {
+    "caption": "CyberChef: From Base64",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Base64"
+    }
+  },
+  {
+    "caption": "CyberChef: From Base85",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Base85"
+    }
+  },
+  {
+    "caption": "CyberChef: From Base92",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Base92"
+    }
+  },
+  {
+    "caption": "CyberChef: From Bech32",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Bech32"
+    }
+  },
+  {
+    "caption": "CyberChef: From Binary",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Binary"
+    }
+  },
+  {
+    "caption": "CyberChef: From Braille",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Braille"
+    }
+  },
+  {
+    "caption": "CyberChef: From COBS",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From COBS"
+    }
+  },
+  {
+    "caption": "CyberChef: From Case Insensitive Regex",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Case Insensitive Regex"
+    }
+  },
+  {
+    "caption": "CyberChef: From Charcode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Charcode"
+    }
+  },
+  {
+    "caption": "CyberChef: From Decimal",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Decimal"
+    }
+  },
+  {
+    "caption": "CyberChef: From Float",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Float"
+    }
+  },
+  {
+    "caption": "CyberChef: From HTML Entity",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From HTML Entity"
+    }
+  },
+  {
+    "caption": "CyberChef: From Hex",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Hex"
+    }
+  },
+  {
+    "caption": "CyberChef: From Hex Content",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Hex Content"
+    }
+  },
+  {
+    "caption": "CyberChef: From Hexdump",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Hexdump"
+    }
+  },
+  {
+    "caption": "CyberChef: From MessagePack",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From MessagePack"
+    }
+  },
+  {
+    "caption": "CyberChef: From Modhex",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Modhex"
+    }
+  },
+  {
+    "caption": "CyberChef: From Morse Code",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Morse Code"
+    }
+  },
+  {
+    "caption": "CyberChef: From Octal",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Octal"
+    }
+  },
+  {
+    "caption": "CyberChef: From Punycode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Punycode"
+    }
+  },
+  {
+    "caption": "CyberChef: From Quoted Printable",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From Quoted Printable"
+    }
+  },
+  {
+    "caption": "CyberChef: From UNIX Timestamp",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "From UNIX Timestamp"
+    }
+  },
+  {
+    "caption": "CyberChef: Fuzzy Match",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Fuzzy Match"
+    }
+  },
+  {
+    "caption": "CyberChef: GOST Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "GOST Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: GOST Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "GOST Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: GOST Hash",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "GOST Hash"
+    }
+  },
+  {
+    "caption": "CyberChef: GOST Key Unwrap",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "GOST Key Unwrap"
+    }
+  },
+  {
+    "caption": "CyberChef: GOST Key Wrap",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "GOST Key Wrap"
+    }
+  },
+  {
+    "caption": "CyberChef: GOST Sign",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "GOST Sign"
+    }
+  },
+  {
+    "caption": "CyberChef: GOST Verify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "GOST Verify"
+    }
+  },
+  {
+    "caption": "CyberChef: Generate De Bruijn Sequence",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generate De Bruijn Sequence"
+    }
+  },
+  {
+    "caption": "CyberChef: Generate ECDSA Key Pair",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generate ECDSA Key Pair"
+    }
+  },
+  {
+    "caption": "CyberChef: Generate HOTP",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generate HOTP"
+    }
+  },
+  {
+    "caption": "CyberChef: Generate Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generate Image"
+    }
+  },
+  {
+    "caption": "CyberChef: Generate Lorem Ipsum",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generate Lorem Ipsum"
+    }
+  },
+  {
+    "caption": "CyberChef: Generate PGP Key Pair",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generate PGP Key Pair"
+    }
+  },
+  {
+    "caption": "CyberChef: Generate QR Code",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generate QR Code"
+    }
+  },
+  {
+    "caption": "CyberChef: Generate RSA Key Pair",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generate RSA Key Pair"
+    }
+  },
+  {
+    "caption": "CyberChef: Generate TOTP",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generate TOTP"
+    }
+  },
+  {
+    "caption": "CyberChef: Generate UUID",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generate UUID"
+    }
+  },
+  {
+    "caption": "CyberChef: Generate all checksums",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generate all checksums"
+    }
+  },
+  {
+    "caption": "CyberChef: Generate all hashes",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generate all hashes"
+    }
+  },
+  {
+    "caption": "CyberChef: Generic Code Beautify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Generic Code Beautify"
+    }
+  },
+  {
+    "caption": "CyberChef: Get All Casings",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Get All Casings"
+    }
+  },
+  {
+    "caption": "CyberChef: Get Time",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Get Time"
+    }
+  },
+  {
+    "caption": "CyberChef: Group IP addresses",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Group IP addresses"
+    }
+  },
+  {
+    "caption": "CyberChef: Gunzip",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Gunzip"
+    }
+  },
+  {
+    "caption": "CyberChef: Gzip",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Gzip"
+    }
+  },
+  {
+    "caption": "CyberChef: HAS-160",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "HAS-160"
+    }
+  },
+  {
+    "caption": "CyberChef: HASSH Client Fingerprint",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "HASSH Client Fingerprint"
+    }
+  },
+  {
+    "caption": "CyberChef: HASSH Server Fingerprint",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "HASSH Server Fingerprint"
+    }
+  },
+  {
+    "caption": "CyberChef: HMAC",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "HMAC"
+    }
+  },
+  {
+    "caption": "CyberChef: HTML To Text",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "HTML To Text"
+    }
+  },
+  {
+    "caption": "CyberChef: HTTP request",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "HTTP request"
+    }
+  },
+  {
+    "caption": "CyberChef: Hamming Distance",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Hamming Distance"
+    }
+  },
+  {
+    "caption": "CyberChef: Haversine distance",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Haversine distance"
+    }
+  },
+  {
+    "caption": "CyberChef: Head",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Head"
+    }
+  },
+  {
+    "caption": "CyberChef: Heatmap chart",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Heatmap chart"
+    }
+  },
+  {
+    "caption": "CyberChef: Hex Density chart",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Hex Density chart"
+    }
+  },
+  {
+    "caption": "CyberChef: Hex to Object Identifier",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Hex to Object Identifier"
+    }
+  },
+  {
+    "caption": "CyberChef: Hex to PEM",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Hex to PEM"
+    }
+  },
+  {
+    "caption": "CyberChef: IPv6 Transition Addresses",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "IPv6 Transition Addresses"
+    }
+  },
+  {
+    "caption": "CyberChef: Image Brightness / Contrast",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Image Brightness / Contrast"
+    }
+  },
+  {
+    "caption": "CyberChef: Image Filter",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Image Filter"
+    }
+  },
+  {
+    "caption": "CyberChef: Image Hue/Saturation/Lightness",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Image Hue/Saturation/Lightness"
+    }
+  },
+  {
+    "caption": "CyberChef: Image Opacity",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Image Opacity"
+    }
+  },
+  {
+    "caption": "CyberChef: Index of Coincidence",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Index of Coincidence"
+    }
+  },
+  {
+    "caption": "CyberChef: Invert Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Invert Image"
+    }
+  },
+  {
+    "caption": "CyberChef: JA3 Fingerprint",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JA3 Fingerprint"
+    }
+  },
+  {
+    "caption": "CyberChef: JA3S Fingerprint",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JA3S Fingerprint"
+    }
+  },
+  {
+    "caption": "CyberChef: JA4 Fingerprint",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JA4 Fingerprint"
+    }
+  },
+  {
+    "caption": "CyberChef: JA4Server Fingerprint",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JA4Server Fingerprint"
+    }
+  },
+  {
+    "caption": "CyberChef: JPath expression",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JPath expression"
+    }
+  },
+  {
+    "caption": "CyberChef: JSON Beautify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JSON Beautify"
+    }
+  },
+  {
+    "caption": "CyberChef: JSON Minify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JSON Minify"
+    }
+  },
+  {
+    "caption": "CyberChef: JSON to CSV",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JSON to CSV"
+    }
+  },
+  {
+    "caption": "CyberChef: JSON to YAML",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JSON to YAML"
+    }
+  },
+  {
+    "caption": "CyberChef: JWK to PEM",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JWK to PEM"
+    }
+  },
+  {
+    "caption": "CyberChef: JWT Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JWT Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: JWT Sign",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JWT Sign"
+    }
+  },
+  {
+    "caption": "CyberChef: JWT Verify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JWT Verify"
+    }
+  },
+  {
+    "caption": "CyberChef: JavaScript Beautify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JavaScript Beautify"
+    }
+  },
+  {
+    "caption": "CyberChef: JavaScript Minify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JavaScript Minify"
+    }
+  },
+  {
+    "caption": "CyberChef: JavaScript Parser",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "JavaScript Parser"
+    }
+  },
+  {
+    "caption": "CyberChef: Jq",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Jq"
+    }
+  },
+  {
+    "caption": "CyberChef: Jsonata Query",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Jsonata Query"
+    }
+  },
+  {
+    "caption": "CyberChef: Jump",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Jump"
+    }
+  },
+  {
+    "caption": "CyberChef: Keccak",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Keccak"
+    }
+  },
+  {
+    "caption": "CyberChef: LM Hash",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "LM Hash"
+    }
+  },
+  {
+    "caption": "CyberChef: LS47 Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "LS47 Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: LS47 Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "LS47 Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: LZ4 Compress",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "LZ4 Compress"
+    }
+  },
+  {
+    "caption": "CyberChef: LZ4 Decompress",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "LZ4 Decompress"
+    }
+  },
+  {
+    "caption": "CyberChef: LZMA Compress",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "LZMA Compress"
+    }
+  },
+  {
+    "caption": "CyberChef: LZMA Decompress",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "LZMA Decompress"
+    }
+  },
+  {
+    "caption": "CyberChef: LZNT1 Decompress",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "LZNT1 Decompress"
+    }
+  },
+  {
+    "caption": "CyberChef: LZString Compress",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "LZString Compress"
+    }
+  },
+  {
+    "caption": "CyberChef: LZString Decompress",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "LZString Decompress"
+    }
+  },
+  {
+    "caption": "CyberChef: Label",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Label"
+    }
+  },
+  {
+    "caption": "CyberChef: Levenshtein Distance",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Levenshtein Distance"
+    }
+  },
+  {
+    "caption": "CyberChef: Lorenz",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Lorenz"
+    }
+  },
+  {
+    "caption": "CyberChef: Luhn Checksum",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Luhn Checksum"
+    }
+  },
+  {
+    "caption": "CyberChef: MD2",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "MD2"
+    }
+  },
+  {
+    "caption": "CyberChef: MD4",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "MD4"
+    }
+  },
+  {
+    "caption": "CyberChef: MD5",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "MD5"
+    }
+  },
+  {
+    "caption": "CyberChef: MD6",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "MD6"
+    }
+  },
+  {
+    "caption": "CyberChef: MIME Decoding",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "MIME Decoding"
+    }
+  },
+  {
+    "caption": "CyberChef: MOD",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "MOD"
+    }
+  },
+  {
+    "caption": "CyberChef: Magic",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Magic"
+    }
+  },
+  {
+    "caption": "CyberChef: Mean",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Mean"
+    }
+  },
+  {
+    "caption": "CyberChef: Median",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Median"
+    }
+  },
+  {
+    "caption": "CyberChef: Merge",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Merge"
+    }
+  },
+  {
+    "caption": "CyberChef: Microsoft Script Decoder",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Microsoft Script Decoder"
+    }
+  },
+  {
+    "caption": "CyberChef: Modular Exponentiation",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Modular Exponentiation"
+    }
+  },
+  {
+    "caption": "CyberChef: Modular Inverse",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Modular Inverse"
+    }
+  },
+  {
+    "caption": "CyberChef: Multiple Bombe",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Multiple Bombe"
+    }
+  },
+  {
+    "caption": "CyberChef: Multiply",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Multiply"
+    }
+  },
+  {
+    "caption": "CyberChef: MurmurHash3",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "MurmurHash3"
+    }
+  },
+  {
+    "caption": "CyberChef: NOT",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "NOT"
+    }
+  },
+  {
+    "caption": "CyberChef: NT Hash",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "NT Hash"
+    }
+  },
+  {
+    "caption": "CyberChef: Normalise Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Normalise Image"
+    }
+  },
+  {
+    "caption": "CyberChef: Normalise Unicode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Normalise Unicode"
+    }
+  },
+  {
+    "caption": "CyberChef: Numberwang",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Numberwang"
+    }
+  },
+  {
+    "caption": "CyberChef: OR",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "OR"
+    }
+  },
+  {
+    "caption": "CyberChef: Object Identifier to Hex",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Object Identifier to Hex"
+    }
+  },
+  {
+    "caption": "CyberChef: Offset checker",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Offset checker"
+    }
+  },
+  {
+    "caption": "CyberChef: Optical Character Recognition",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Optical Character Recognition"
+    }
+  },
+  {
+    "caption": "CyberChef: P-list Viewer",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "P-list Viewer"
+    }
+  },
+  {
+    "caption": "CyberChef: PEM to Hex",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "PEM to Hex"
+    }
+  },
+  {
+    "caption": "CyberChef: PEM to JWK",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "PEM to JWK"
+    }
+  },
+  {
+    "caption": "CyberChef: PGP Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "PGP Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: PGP Decrypt and Verify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "PGP Decrypt and Verify"
+    }
+  },
+  {
+    "caption": "CyberChef: PGP Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "PGP Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: PGP Encrypt and Sign",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "PGP Encrypt and Sign"
+    }
+  },
+  {
+    "caption": "CyberChef: PGP Sign",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "PGP Sign"
+    }
+  },
+  {
+    "caption": "CyberChef: PGP Verify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "PGP Verify"
+    }
+  },
+  {
+    "caption": "CyberChef: PHP Deserialize",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "PHP Deserialize"
+    }
+  },
+  {
+    "caption": "CyberChef: PHP Serialize",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "PHP Serialize"
+    }
+  },
+  {
+    "caption": "CyberChef: PRESENT Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "PRESENT Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: PRESENT Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "PRESENT Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Pad lines",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Pad lines"
+    }
+  },
+  {
+    "caption": "CyberChef: Parity Bit",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parity Bit"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse ASN.1 hex string",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse ASN.1 hex string"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse CSR",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse CSR"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse DateTime",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse DateTime"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse Ethernet frame",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse Ethernet frame"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse IP range",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse IP range"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse IPv4 header",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse IPv4 header"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse IPv6 address",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse IPv6 address"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse ObjectID timestamp",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse ObjectID timestamp"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse PGP Key",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse PGP Key"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse QR Code",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse QR Code"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse SSH Host Key",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse SSH Host Key"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse TCP",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse TCP"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse TLS record",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse TLS record"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse TLV",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse TLV"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse UDP",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse UDP"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse UNIX file permissions",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse UNIX file permissions"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse URI",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse URI"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse User Agent",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse User Agent"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse X.509 CRL",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse X.509 CRL"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse X.509 certificate",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse X.509 certificate"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse X.509 certificate bundles",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse X.509 certificate bundles"
+    }
+  },
+  {
+    "caption": "CyberChef: Parse colour code",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Parse colour code"
+    }
+  },
+  {
+    "caption": "CyberChef: Play Media",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Play Media"
+    }
+  },
+  {
+    "caption": "CyberChef: Power Set",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Power Set"
+    }
+  },
+  {
+    "caption": "CyberChef: Protobuf Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Protobuf Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: Protobuf Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Protobuf Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: Pseudo-Random Integer Generator",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Pseudo-Random Integer Generator"
+    }
+  },
+  {
+    "caption": "CyberChef: Pseudo-Random Number Generator",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Pseudo-Random Number Generator"
+    }
+  },
+  {
+    "caption": "CyberChef: Pseudo-Random Prime Generator",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Pseudo-Random Prime Generator"
+    }
+  },
+  {
+    "caption": "CyberChef: Public Key from Certificate",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Public Key from Certificate"
+    }
+  },
+  {
+    "caption": "CyberChef: Public Key from Private Key",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Public Key from Private Key"
+    }
+  },
+  {
+    "caption": "CyberChef: RAKE",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "RAKE"
+    }
+  },
+  {
+    "caption": "CyberChef: RC2 Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "RC2 Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: RC2 Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "RC2 Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: RC4",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "RC4"
+    }
+  },
+  {
+    "caption": "CyberChef: RC4 Drop",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "RC4 Drop"
+    }
+  },
+  {
+    "caption": "CyberChef: RC6 Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "RC6 Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: RC6 Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "RC6 Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: RIPEMD",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "RIPEMD"
+    }
+  },
+  {
+    "caption": "CyberChef: ROR13",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "ROR13"
+    }
+  },
+  {
+    "caption": "CyberChef: ROT13",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "ROT13"
+    }
+  },
+  {
+    "caption": "CyberChef: ROT13 Brute Force",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "ROT13 Brute Force"
+    }
+  },
+  {
+    "caption": "CyberChef: ROT47",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "ROT47"
+    }
+  },
+  {
+    "caption": "CyberChef: ROT47 Brute Force",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "ROT47 Brute Force"
+    }
+  },
+  {
+    "caption": "CyberChef: ROT8000",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "ROT8000"
+    }
+  },
+  {
+    "caption": "CyberChef: RSA Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "RSA Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: RSA Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "RSA Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: RSA Sign",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "RSA Sign"
+    }
+  },
+  {
+    "caption": "CyberChef: RSA Verify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "RSA Verify"
+    }
+  },
+  {
+    "caption": "CyberChef: Rabbit",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Rabbit"
+    }
+  },
+  {
+    "caption": "CyberChef: Rail Fence Cipher Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Rail Fence Cipher Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: Rail Fence Cipher Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Rail Fence Cipher Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: Randomize Colour Palette",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Randomize Colour Palette"
+    }
+  },
+  {
+    "caption": "CyberChef: Raw Deflate",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Raw Deflate"
+    }
+  },
+  {
+    "caption": "CyberChef: Raw Inflate",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Raw Inflate"
+    }
+  },
+  {
+    "caption": "CyberChef: Register",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Register"
+    }
+  },
+  {
+    "caption": "CyberChef: Regular expression",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Regular expression"
+    }
+  },
+  {
+    "caption": "CyberChef: Remove ANSI Escape Codes",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Remove ANSI Escape Codes"
+    }
+  },
+  {
+    "caption": "CyberChef: Remove Diacritics",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Remove Diacritics"
+    }
+  },
+  {
+    "caption": "CyberChef: Remove EXIF",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Remove EXIF"
+    }
+  },
+  {
+    "caption": "CyberChef: Remove line numbers",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Remove line numbers"
+    }
+  },
+  {
+    "caption": "CyberChef: Remove null bytes",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Remove null bytes"
+    }
+  },
+  {
+    "caption": "CyberChef: Remove whitespace",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Remove whitespace"
+    }
+  },
+  {
+    "caption": "CyberChef: Render Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Render Image"
+    }
+  },
+  {
+    "caption": "CyberChef: Render Markdown",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Render Markdown"
+    }
+  },
+  {
+    "caption": "CyberChef: Render PDF",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Render PDF"
+    }
+  },
+  {
+    "caption": "CyberChef: Resize Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Resize Image"
+    }
+  },
+  {
+    "caption": "CyberChef: Return",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Return"
+    }
+  },
+  {
+    "caption": "CyberChef: Reverse",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Reverse"
+    }
+  },
+  {
+    "caption": "CyberChef: Rison Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Rison Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: Rison Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Rison Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: Rotate Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Rotate Image"
+    }
+  },
+  {
+    "caption": "CyberChef: Rotate left",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Rotate left"
+    }
+  },
+  {
+    "caption": "CyberChef: Rotate right",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Rotate right"
+    }
+  },
+  {
+    "caption": "CyberChef: SHA0",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SHA0"
+    }
+  },
+  {
+    "caption": "CyberChef: SHA1",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SHA1"
+    }
+  },
+  {
+    "caption": "CyberChef: SHA2",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SHA2"
+    }
+  },
+  {
+    "caption": "CyberChef: SHA3",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SHA3"
+    }
+  },
+  {
+    "caption": "CyberChef: SIGABA",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SIGABA"
+    }
+  },
+  {
+    "caption": "CyberChef: SM2 Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SM2 Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: SM2 Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SM2 Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: SM3",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SM3"
+    }
+  },
+  {
+    "caption": "CyberChef: SM4 Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SM4 Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: SM4 Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SM4 Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: SQL Beautify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SQL Beautify"
+    }
+  },
+  {
+    "caption": "CyberChef: SQL Minify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SQL Minify"
+    }
+  },
+  {
+    "caption": "CyberChef: SSDEEP",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SSDEEP"
+    }
+  },
+  {
+    "caption": "CyberChef: SUB",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "SUB"
+    }
+  },
+  {
+    "caption": "CyberChef: Salsa20",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Salsa20"
+    }
+  },
+  {
+    "caption": "CyberChef: Scan for Embedded Files",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Scan for Embedded Files"
+    }
+  },
+  {
+    "caption": "CyberChef: Scatter chart",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Scatter chart"
+    }
+  },
+  {
+    "caption": "CyberChef: Scrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Scrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Series chart",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Series chart"
+    }
+  },
+  {
+    "caption": "CyberChef: Set Difference",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Set Difference"
+    }
+  },
+  {
+    "caption": "CyberChef: Set Intersection",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Set Intersection"
+    }
+  },
+  {
+    "caption": "CyberChef: Set Union",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Set Union"
+    }
+  },
+  {
+    "caption": "CyberChef: Shake",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Shake"
+    }
+  },
+  {
+    "caption": "CyberChef: Sharpen Image",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Sharpen Image"
+    }
+  },
+  {
+    "caption": "CyberChef: Show Base64 offsets",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Show Base64 offsets"
+    }
+  },
+  {
+    "caption": "CyberChef: Show on map",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Show on map"
+    }
+  },
+  {
+    "caption": "CyberChef: Shuffle",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Shuffle"
+    }
+  },
+  {
+    "caption": "CyberChef: Sleep",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Sleep"
+    }
+  },
+  {
+    "caption": "CyberChef: Snefru",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Snefru"
+    }
+  },
+  {
+    "caption": "CyberChef: Sort",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Sort"
+    }
+  },
+  {
+    "caption": "CyberChef: Split",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Split"
+    }
+  },
+  {
+    "caption": "CyberChef: Split Colour Channels",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Split Colour Channels"
+    }
+  },
+  {
+    "caption": "CyberChef: Standard Deviation",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Standard Deviation"
+    }
+  },
+  {
+    "caption": "CyberChef: Streebog",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Streebog"
+    }
+  },
+  {
+    "caption": "CyberChef: Strings",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Strings"
+    }
+  },
+  {
+    "caption": "CyberChef: Strip HTML tags",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Strip HTML tags"
+    }
+  },
+  {
+    "caption": "CyberChef: Strip HTTP headers",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Strip HTTP headers"
+    }
+  },
+  {
+    "caption": "CyberChef: Strip IPv4 header",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Strip IPv4 header"
+    }
+  },
+  {
+    "caption": "CyberChef: Strip TCP header",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Strip TCP header"
+    }
+  },
+  {
+    "caption": "CyberChef: Strip UDP header",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Strip UDP header"
+    }
+  },
+  {
+    "caption": "CyberChef: Subsection",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Subsection"
+    }
+  },
+  {
+    "caption": "CyberChef: Substitute",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Substitute"
+    }
+  },
+  {
+    "caption": "CyberChef: Subtract",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Subtract"
+    }
+  },
+  {
+    "caption": "CyberChef: Sum",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Sum"
+    }
+  },
+  {
+    "caption": "CyberChef: Swap case",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Swap case"
+    }
+  },
+  {
+    "caption": "CyberChef: Swap endianness",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Swap endianness"
+    }
+  },
+  {
+    "caption": "CyberChef: Symmetric Difference",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Symmetric Difference"
+    }
+  },
+  {
+    "caption": "CyberChef: Syntax highlighter",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Syntax highlighter"
+    }
+  },
+  {
+    "caption": "CyberChef: TCP/IP Checksum",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "TCP/IP Checksum"
+    }
+  },
+  {
+    "caption": "CyberChef: TEA Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "TEA Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: TEA Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "TEA Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Tail",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Tail"
+    }
+  },
+  {
+    "caption": "CyberChef: Take bytes",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Take bytes"
+    }
+  },
+  {
+    "caption": "CyberChef: Take nth bytes",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Take nth bytes"
+    }
+  },
+  {
+    "caption": "CyberChef: Tar",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Tar"
+    }
+  },
+  {
+    "caption": "CyberChef: Template",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Template"
+    }
+  },
+  {
+    "caption": "CyberChef: Text Encoding Brute Force",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Text Encoding Brute Force"
+    }
+  },
+  {
+    "caption": "CyberChef: Text-Integer Conversion",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Text-Integer Conversion"
+    }
+  },
+  {
+    "caption": "CyberChef: To BCD",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To BCD"
+    }
+  },
+  {
+    "caption": "CyberChef: To Base",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Base"
+    }
+  },
+  {
+    "caption": "CyberChef: To Base32",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Base32"
+    }
+  },
+  {
+    "caption": "CyberChef: To Base45",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Base45"
+    }
+  },
+  {
+    "caption": "CyberChef: To Base58",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Base58"
+    }
+  },
+  {
+    "caption": "CyberChef: To Base62",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Base62"
+    }
+  },
+  {
+    "caption": "CyberChef: To Base64",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Base64"
+    }
+  },
+  {
+    "caption": "CyberChef: To Base85",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Base85"
+    }
+  },
+  {
+    "caption": "CyberChef: To Base92",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Base92"
+    }
+  },
+  {
+    "caption": "CyberChef: To Bech32",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Bech32"
+    }
+  },
+  {
+    "caption": "CyberChef: To Binary",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Binary"
+    }
+  },
+  {
+    "caption": "CyberChef: To Braille",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Braille"
+    }
+  },
+  {
+    "caption": "CyberChef: To COBS",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To COBS"
+    }
+  },
+  {
+    "caption": "CyberChef: To Camel case",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Camel case"
+    }
+  },
+  {
+    "caption": "CyberChef: To Case Insensitive Regex",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Case Insensitive Regex"
+    }
+  },
+  {
+    "caption": "CyberChef: To Charcode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Charcode"
+    }
+  },
+  {
+    "caption": "CyberChef: To Decimal",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Decimal"
+    }
+  },
+  {
+    "caption": "CyberChef: To Float",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Float"
+    }
+  },
+  {
+    "caption": "CyberChef: To HTML Entity",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To HTML Entity"
+    }
+  },
+  {
+    "caption": "CyberChef: To Hex",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Hex"
+    }
+  },
+  {
+    "caption": "CyberChef: To Hex Content",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Hex Content"
+    }
+  },
+  {
+    "caption": "CyberChef: To Hexdump",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Hexdump"
+    }
+  },
+  {
+    "caption": "CyberChef: To Kebab case",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Kebab case"
+    }
+  },
+  {
+    "caption": "CyberChef: To Lower case",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Lower case"
+    }
+  },
+  {
+    "caption": "CyberChef: To MessagePack",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To MessagePack"
+    }
+  },
+  {
+    "caption": "CyberChef: To Modhex",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Modhex"
+    }
+  },
+  {
+    "caption": "CyberChef: To Morse Code",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Morse Code"
+    }
+  },
+  {
+    "caption": "CyberChef: To Octal",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Octal"
+    }
+  },
+  {
+    "caption": "CyberChef: To Punycode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Punycode"
+    }
+  },
+  {
+    "caption": "CyberChef: To Quoted Printable",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Quoted Printable"
+    }
+  },
+  {
+    "caption": "CyberChef: To Snake case",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Snake case"
+    }
+  },
+  {
+    "caption": "CyberChef: To Table",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Table"
+    }
+  },
+  {
+    "caption": "CyberChef: To UNIX Timestamp",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To UNIX Timestamp"
+    }
+  },
+  {
+    "caption": "CyberChef: To Upper case",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "To Upper case"
+    }
+  },
+  {
+    "caption": "CyberChef: Translate DateTime Format",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Translate DateTime Format"
+    }
+  },
+  {
+    "caption": "CyberChef: Triple DES Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Triple DES Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Triple DES Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Triple DES Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Twofish Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Twofish Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Twofish Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Twofish Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: Typex",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Typex"
+    }
+  },
+  {
+    "caption": "CyberChef: UNIX Timestamp to Windows Filetime",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "UNIX Timestamp to Windows Filetime"
+    }
+  },
+  {
+    "caption": "CyberChef: URL Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "URL Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: URL Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "URL Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: Unescape Unicode Characters",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Unescape Unicode Characters"
+    }
+  },
+  {
+    "caption": "CyberChef: Unescape string",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Unescape string"
+    }
+  },
+  {
+    "caption": "CyberChef: Unicode Text Format",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Unicode Text Format"
+    }
+  },
+  {
+    "caption": "CyberChef: Unique",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Unique"
+    }
+  },
+  {
+    "caption": "CyberChef: Untar",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Untar"
+    }
+  },
+  {
+    "caption": "CyberChef: Unzip",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Unzip"
+    }
+  },
+  {
+    "caption": "CyberChef: VarInt Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "VarInt Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: VarInt Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "VarInt Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: View Bit Plane",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "View Bit Plane"
+    }
+  },
+  {
+    "caption": "CyberChef: Vigenère Decode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Vigenère Decode"
+    }
+  },
+  {
+    "caption": "CyberChef: Vigenère Encode",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Vigenère Encode"
+    }
+  },
+  {
+    "caption": "CyberChef: Whirlpool",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Whirlpool"
+    }
+  },
+  {
+    "caption": "CyberChef: Windows Filetime to UNIX Timestamp",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Windows Filetime to UNIX Timestamp"
+    }
+  },
+  {
+    "caption": "CyberChef: Wrap",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Wrap"
+    }
+  },
+  {
+    "caption": "CyberChef: XKCD Random Number",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XKCD Random Number"
+    }
+  },
+  {
+    "caption": "CyberChef: XML Beautify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XML Beautify"
+    }
+  },
+  {
+    "caption": "CyberChef: XML Minify",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XML Minify"
+    }
+  },
+  {
+    "caption": "CyberChef: XOR",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XOR"
+    }
+  },
+  {
+    "caption": "CyberChef: XOR Brute Force",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XOR Brute Force"
+    }
+  },
+  {
+    "caption": "CyberChef: XOR Checksum",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XOR Checksum"
+    }
+  },
+  {
+    "caption": "CyberChef: XPRESS Decompress",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XPRESS Decompress"
+    }
+  },
+  {
+    "caption": "CyberChef: XPRESS LZ77+Huffman Decompress",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XPRESS LZ77+Huffman Decompress"
+    }
+  },
+  {
+    "caption": "CyberChef: XPath expression",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XPath expression"
+    }
+  },
+  {
+    "caption": "CyberChef: XSalsa20",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XSalsa20"
+    }
+  },
+  {
+    "caption": "CyberChef: XTEA Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XTEA Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: XTEA Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XTEA Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: XXTEA Decrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XXTEA Decrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: XXTEA Encrypt",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "XXTEA Encrypt"
+    }
+  },
+  {
+    "caption": "CyberChef: YAML to JSON",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "YAML to JSON"
+    }
+  },
+  {
+    "caption": "CyberChef: YARA Rules",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "YARA Rules"
+    }
+  },
+  {
+    "caption": "CyberChef: Zip",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Zip"
+    }
+  },
+  {
+    "caption": "CyberChef: Zlib Deflate",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Zlib Deflate"
+    }
+  },
+  {
+    "caption": "CyberChef: Zlib Inflate",
+    "command": "cyber_chef_op",
+    "args": {
+      "op": "Zlib Inflate"
+    }
+  }
+]

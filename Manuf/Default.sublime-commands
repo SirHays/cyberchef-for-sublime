@@ -1,0 +1,37 @@
+[
+    {
+        "caption": "Manuf: Resolve MAC Vendors Inline (Short Name)",
+        "command": "manuf_annotate",
+        "args": {"mode": "short"}
+    },
+    {
+        "caption": "Manuf: Resolve MAC Vendors Inline (Full Vendor Name)",
+        "command": "manuf_annotate",
+        "args": {"mode": "full"}
+    },
+    {
+        "caption": "Manuf: Convert MACs to Wireshark Format (Vendor_xx:xx:xx)",
+        "command": "manuf_annotate",
+        "args": {"mode": "wireshark"}
+    },
+    {
+        "caption": "Manuf: Show MAC Vendor Tooltip Popup",
+        "command": "manuf_popup"
+    },
+    {
+        "caption": "Manuf: Lookup MAC Address or OUI Prefix...",
+        "command": "manuf_lookup_prompt"
+    },
+    {
+        "caption": "Manuf: Search OUI Prefixes by Vendor Name...",
+        "command": "manuf_search_vendor"
+    },
+    {
+        "caption": "Manuf: Extract All MAC Addresses & Vendors (Report Tab)",
+        "command": "manuf_extract_report"
+    },
+    {
+        "caption": "Manuf: Update MAC Vendor Database from Wireshark",
+        "command": "manuf_update_db"
+    }
+]
